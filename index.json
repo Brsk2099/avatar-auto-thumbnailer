@@ -6,6 +6,19 @@
   "packages": {
     "com.brsk.avatar-auto-thumbnailer": {
       "versions": {
+        "1.0.1": {
+          "name": "com.brsk.avatar-auto-thumbnailer",
+          "displayName": "Avatar Auto Thumbnailer",
+          "version": "1.0.1",
+          "unity": "2022.3",
+          "description": "VRChatアバターのサムネを撮って登録するツール",
+          "author": { "name": "Brsk", "email": "Brsk2099@users.noreply.github.com" },
+          "license": "MIT",
+          "vpmDependencies": { "com.vrchat.avatars": ">=3.10.6" },
+          "legacyFolders": { "Assets\\AvatarAutoThumbnailer": "d6ccd20c0aeb44a28a690b522a8c6ec7" },
+          "zipSHA256": "c9401be8a0e4ba3eefd9a8d761324a16b10945fd5326b02f33a3cd8da3cab75a",
+          "url": "https://github.com/Brsk2099/avatar-auto-thumbnailer/releases/download/1.0.1/com.brsk.avatar-auto-thumbnailer-1.0.1.zip"
+        },
         "1.0.0": {
           "name": "com.brsk.avatar-auto-thumbnailer",
           "displayName": "Avatar Auto Thumbnailer",
