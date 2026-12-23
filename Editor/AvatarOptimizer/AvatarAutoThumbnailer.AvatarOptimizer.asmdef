@@ -1,0 +1,14 @@
+{
+  "name": "AvatarAutoThumbnailer.AvatarOptimizer",
+  "references": ["AvatarAutoThumbnailer", "VRC.SDKBase", "com.anatawa12.avatar-optimizer.api.editor"],
+  "includePlatforms": ["Editor"],
+  "autoReferenced": false,
+  "defineConstraints": ["AVATAR_OPTIMIZER_API"],
+  "versionDefines": [
+    {
+      "name": "com.anatawa12.avatar-optimizer",
+      "expression": "1.6.0",
+      "define": "AVATAR_OPTIMIZER_API"
+    }
+  ]
+}

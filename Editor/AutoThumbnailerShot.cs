@@ -48,6 +48,9 @@ namespace AvatarAutoThumbnailer.EditorTools
                 avatar.transform.SetPositionAndRotation(Vector3.zero, Quaternion.identity);
                 avatar.SetActive(true);
 
+                // 撮影には要らない。残しておくと、変換するツールに知らない部品だと警告されることがある
+                Object.DestroyImmediate(avatar.GetComponent<AutoThumbnailer>());
+
                 ApplyNdmf(avatar);
 
                 var animator = avatar.GetComponent<Animator>();
