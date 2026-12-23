@@ -16,7 +16,7 @@
           "license": "MIT",
           "vpmDependencies": { "com.vrchat.avatars": ">=3.10.6" },
           "legacyFolders": { "Assets\\AvatarAutoThumbnailer": "d6ccd20c0aeb44a28a690b522a8c6ec7" },
-          "zipSHA256": "f654bead2f1ded559feedc230c330e92dd3bdf5401f25b2924bcdfeeaeec88ab",
+          "zipSHA256": "0ad63b2f6064d1f5cd12a8c100c8fbf8f66e9286de71631719dd1a12fd09c0ee",
           "url": "https://github.com/Brsk2099/avatar-auto-thumbnailer/releases/download/1.0.0/com.brsk.avatar-auto-thumbnailer-1.0.0.zip"
         }
       }
