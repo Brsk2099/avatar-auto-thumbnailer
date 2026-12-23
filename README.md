@@ -13,7 +13,7 @@ https://brsk2099.github.io/avatar-auto-thumbnailer/ を開いて「VCC に追加
 
 ### unitypackageで入れる方法
 
-unitypackageをUnityにドラッグして、Importを押します。
+unitypackageをUnityにドラッグして、Importを押します。[BOOTH](https://booth.pm/ja/items/9490390)か[Releases](https://github.com/Brsk2099/avatar-auto-thumbnailer/releases)からダウンロードできます。
 
 ## 動作環境
 
@@ -49,6 +49,8 @@ Unity 2022.3 と VRChat SDK - Avatars 3.10.6 以上が必要です。
 
 個人で作ったもので、VRChat Inc. とは関係ありません。
 
-MIT Licenseです。Boothの支援版も中身は同じです。
+MIT Licenseです。
+
+[BOOTH](https://booth.pm/ja/items/9490390)でも配布しています。「コーヒー代」の方も中身は同じです。
 
 画像のモデル：[オリジナル3Dモデル「rurune」-ルルネ-](https://booth.pm/ja/items/5957830) ©Paryi（IKUSIA）
