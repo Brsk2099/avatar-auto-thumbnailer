@@ -7,9 +7,15 @@ VRChatアバターのサムネをUnityで撮って、そのまま登録するツ
 
 ## 入れ方
 
-VCCを使っている人は https://brsk2099.github.io/avatar-auto-thumbnailer/ で「VCC に追加」を押してから、VCCのプロジェクト画面で Avatar Auto Thumbnailer を追加してください。
+### VCC経由で入れる方法
 
-使っていない人は、unitypackageをUnityにドラッグすれば入ります。
+https://brsk2099.github.io/avatar-auto-thumbnailer/ を開いて「VCC に追加」を押します。そのあと、VCCのプロジェクト画面で Avatar Auto Thumbnailer を追加してください。
+
+### unitypackageで入れる方法
+
+unitypackageをUnityにドラッグして、Importを押します。
+
+## 動作環境
 
 Unity 2022.3 と VRChat SDK - Avatars 3.10.6 以上が必要です。
 
