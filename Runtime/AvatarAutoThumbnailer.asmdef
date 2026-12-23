@@ -1,0 +1,1 @@
+{ "name": "AvatarAutoThumbnailer", "references": ["VRC.SDKBase", "VRC.SDK3A"], "autoReferenced": true }
